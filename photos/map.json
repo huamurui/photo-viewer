@@ -320,6 +320,134 @@
     "thumb_height": 531
   },
   {
+    "name": "IMG_20260831_175454.jpg",
+    "url": "./photos/IMG_20260831_175454.jpg",
+    "thumb_url": "./photos/thumbs/IMG_20260831_175454.jpg",
+    "exif": {
+      "Date": "2026-08-31",
+      "Focal": "6.25mm",
+      "FNumber": 1.68,
+      "ISO": 75,
+      "ExposureTime": "1/100"
+    },
+    "width": 8160,
+    "height": 6144,
+    "thumb_width": 500,
+    "thumb_height": 376
+  },
+  {
+    "name": "IMG_20261206_133024.jpg",
+    "url": "./photos/IMG_20261206_133024.jpg",
+    "thumb_url": "./photos/thumbs/IMG_20261206_133024.jpg",
+    "exif": {
+      "Date": "2026-12-06",
+      "Focal": "3.09mm",
+      "FNumber": 0.95,
+      "ISO": 1113,
+      "ExposureTime": "1/50"
+    },
+    "width": 1708,
+    "height": 4080,
+    "thumb_width": 500,
+    "thumb_height": 1194
+  },
+  {
+    "name": "IMG_20261206_174435.jpg",
+    "url": "./photos/IMG_20261206_174435.jpg",
+    "thumb_url": "./photos/thumbs/IMG_20261206_174435.jpg",
+    "exif": {
+      "Date": "2026-12-06",
+      "Focal": "6.25mm",
+      "FNumber": 1.68,
+      "ISO": 1284,
+      "ExposureTime": "1/50"
+    },
+    "width": 3644,
+    "height": 2480,
+    "thumb_width": 500,
+    "thumb_height": 340
+  },
+  {
+    "name": "IMG_20261206_174913.jpg",
+    "url": "./photos/IMG_20261206_174913.jpg",
+    "thumb_url": "./photos/thumbs/IMG_20261206_174913.jpg",
+    "exif": {
+      "Date": "2026-11-20",
+      "Focal": "13.3mm",
+      "FNumber": 2.57,
+      "ISO": 72,
+      "ExposureTime": "1/800"
+    },
+    "width": 2036,
+    "height": 3168,
+    "thumb_width": 500,
+    "thumb_height": 778
+  },
+  {
+    "name": "IMG_20261206_175000.jpg",
+    "url": "./photos/IMG_20261206_175000.jpg",
+    "thumb_url": "./photos/thumbs/IMG_20261206_175000.jpg",
+    "exif": {
+      "Date": "2026-11-19",
+      "Focal": "13.3mm",
+      "FNumber": 2.57,
+      "ISO": 72,
+      "ExposureTime": "1/2000"
+    },
+    "width": 4588,
+    "height": 4148,
+    "thumb_width": 500,
+    "thumb_height": 452
+  },
+  {
+    "name": "IMG_20261206_175459.jpg",
+    "url": "./photos/IMG_20261206_175459.jpg",
+    "thumb_url": "./photos/thumbs/IMG_20261206_175459.jpg",
+    "exif": {
+      "Date": "2026-06-24",
+      "Focal": "6.25mm",
+      "FNumber": 1.68,
+      "ISO": 128,
+      "ExposureTime": "1/250"
+    },
+    "width": 3020,
+    "height": 2356,
+    "thumb_width": 500,
+    "thumb_height": 390
+  },
+  {
+    "name": "IMG_20261206_175631.jpg",
+    "url": "./photos/IMG_20261206_175631.jpg",
+    "thumb_url": "./photos/thumbs/IMG_20261206_175631.jpg",
+    "exif": {
+      "Date": "2026-08-03",
+      "Focal": "6.25mm",
+      "FNumber": 1.68,
+      "ISO": 341,
+      "ExposureTime": "1/5000"
+    },
+    "width": 3436,
+    "height": 2600,
+    "thumb_width": 500,
+    "thumb_height": 378
+  },
+  {
+    "name": "IMG_20261206_175759.jpg",
+    "url": "./photos/IMG_20261206_175759.jpg",
+    "thumb_url": "./photos/thumbs/IMG_20261206_175759.jpg",
+    "exif": {
+      "Date": "2026-08-03",
+      "Focal": "6.25mm",
+      "FNumber": 1.68,
+      "ISO": 50,
+      "ExposureTime": "1/1250"
+    },
+    "width": 6100,
+    "height": 6032,
+    "thumb_width": 500,
+    "thumb_height": 495
+  },
+  {
     "name": "P1060280-已增强-NR.jpg",
     "url": "./photos/P1060280-已增强-NR.jpg",
     "thumb_url": "./photos/thumbs/P1060280-已增强-NR.jpg",
@@ -437,7 +565,7 @@
     "thumb_url": "./photos/thumbs/P1060444-已增强-NR.jpg",
     "exif": {
       "Date": "2025-01-10",
-      "Focal": "-mm",
+      "Focal": "-",
       "FNumber": "-",
       "ISO": 1600,
       "ExposureTime": "1/60"
@@ -1061,7 +1189,7 @@
     "thumb_url": "./photos/thumbs/P1070491-已增强-NR.jpg",
     "exif": {
       "Date": "2025-03-30",
-      "Focal": "-mm",
+      "Focal": "-",
       "FNumber": "-",
       "ISO": 3200,
       "ExposureTime": "1/10"
@@ -1093,7 +1221,7 @@
     "thumb_url": "./photos/thumbs/P1070561-已增强-NR.jpg",
     "exif": {
       "Date": "2025-04-02",
-      "Focal": "-mm",
+      "Focal": "-",
       "FNumber": "-",
       "ISO": 160,
       "ExposureTime": "1/50"
@@ -1173,7 +1301,7 @@
     "thumb_url": "./photos/thumbs/P1070643-已增强-NR.jpg",
     "exif": {
       "Date": "2025-04-05",
-      "Focal": "-mm",
+      "Focal": "-",
       "FNumber": "-",
       "ISO": 320,
       "ExposureTime": "1/125"
@@ -1189,7 +1317,7 @@
     "thumb_url": "./photos/thumbs/P1070653-已增强-NR.jpg",
     "exif": {
       "Date": "2025-04-05",
-      "Focal": "-mm",
+      "Focal": "-",
       "FNumber": "-",
       "ISO": 160,
       "ExposureTime": "1/200"
@@ -2341,7 +2469,7 @@
     "thumb_url": "./photos/thumbs/SAM_0644-已增强-NR.jpg",
     "exif": {
       "Date": "2025-07-05",
-      "Focal": "-mm",
+      "Focal": "-",
       "FNumber": "-",
       "ISO": 1250,
       "ExposureTime": "1/30"
@@ -2357,7 +2485,7 @@
     "thumb_url": "./photos/thumbs/SAM_0646-已增强-NR.jpg",
     "exif": {
       "Date": "2025-07-05",
-      "Focal": "-mm",
+      "Focal": "-",
       "FNumber": "-",
       "ISO": 1000,
       "ExposureTime": "1/30"
@@ -2458,10 +2586,10 @@
       "ISO": 800,
       "ExposureTime": "1/160"
     },
-    "width": 6480,
-    "height": 4320,
+    "width": 4320,
+    "height": 6480,
     "thumb_width": 500,
-    "thumb_height": 333
+    "thumb_height": 750
   },
   {
     "name": "SAM_1103-已增强-NR.jpg",
@@ -2549,7 +2677,7 @@
     "thumb_url": "./photos/thumbs/SAM_1224.jpg",
     "exif": {
       "Date": "2025-09-17",
-      "Focal": "-mm",
+      "Focal": "-",
       "FNumber": "-",
       "ISO": 100,
       "ExposureTime": "-"
@@ -2709,7 +2837,7 @@
     "thumb_url": "./photos/thumbs/SAM_3487_1.jpg",
     "exif": {
       "Date": "2025-11-22",
-      "Focal": "-mm",
+      "Focal": "-",
       "FNumber": "-",
       "ISO": 200,
       "ExposureTime": "1/60"
@@ -2741,7 +2869,7 @@
     "thumb_url": "./photos/thumbs/SAM_3597_1.jpg",
     "exif": {
       "Date": "2025-12-06",
-      "Focal": "-mm",
+      "Focal": "-",
       "FNumber": "-",
       "ISO": 125,
       "ExposureTime": "1/160"
@@ -2773,7 +2901,7 @@
     "thumb_url": "./photos/thumbs/SAM_3717_1.jpg",
     "exif": {
       "Date": "2025-12-21",
-      "Focal": "-mm",
+      "Focal": "-",
       "FNumber": "-",
       "ISO": 100,
       "ExposureTime": "1/250"
